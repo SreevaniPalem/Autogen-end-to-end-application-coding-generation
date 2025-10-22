@@ -18,7 +18,5 @@ pip install -r requirements.txt
 
 ## To run
 
-Place the main application file (app.py), the pipeline file (pipeline_logic.py), and the requirements.txt file in the same directory.
-Start the Streamlit application from your terminal:
-
 command - strealit run streamlit_app.py
+
